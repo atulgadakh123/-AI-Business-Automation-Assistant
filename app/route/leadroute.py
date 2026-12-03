@@ -1,7 +1,7 @@
 
 from fastapi import APIRouter, HTTPException, Depends
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
-from autoflow.email_service import send_lead_notification
+from app.autoflow.email_service import send_lead_notification
 from jose import jwt, JWTError
 
 from app.database.lead import (
