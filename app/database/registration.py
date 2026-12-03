@@ -2,18 +2,12 @@
 import sqlite3
 
 
-# # Database Connection
-# def get_connection():
-#     conn = sqlite3.connect("./data/business.db")
-#     conn.row_factory = sqlite3.Row
-#     return conn
-from pathlib import Path
+import os
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-DB_PATH = BASE_DIR / "data" / "business.db"
+os.makedirs("app/data", exist_ok=True)
 
 def get_connection():
-    conn = sqlite3.connect(DB_PATH)
+    conn = sqlite3.connect("app/data/business.db")
     conn.row_factory = sqlite3.Row
     return conn
 
