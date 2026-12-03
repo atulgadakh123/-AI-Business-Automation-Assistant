@@ -1,5 +1,5 @@
-
-const API_URL = "http://127.0.0.1:8000/auth";
+const API_URL = "https://ai-business-automation-assistant-sksb.onrender.com";
+//const API_URL = "http://127.0.0.1:8000/auth";
 
 // Page Switching
 const registerPage = document.getElementById("register-page");
