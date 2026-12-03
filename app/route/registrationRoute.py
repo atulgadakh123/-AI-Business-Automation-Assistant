@@ -1,7 +1,7 @@
 
 from fastapi import APIRouter, HTTPException
-from schema.registrationSchema import RegisterSchema, LoginSchema
-from database.registration import register_user, get_user
+from app.schema.registrationSchema import RegisterSchema, LoginSchema
+from app.database.registration import register_user, get_user
 from jose import jwt
 from datetime import datetime, timedelta, timezone
 from argon2 import PasswordHasher

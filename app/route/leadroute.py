@@ -4,7 +4,7 @@ from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from autoflow.email_service import send_lead_notification
 from jose import jwt, JWTError
 
-from database.lead import (
+from app.database.lead import (
     add_lead,
     get_all_leads,
     get_lead_by_id,
@@ -13,7 +13,7 @@ from database.lead import (
     delete_lead
 )
 
-from schema.leadschema import LeadCreate, LeadUpdate
+from app.schema.leadschema import LeadCreate, LeadUpdate
 
 
 lead = APIRouter(
