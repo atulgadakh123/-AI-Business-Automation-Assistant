@@ -1,6 +1,6 @@
 
 import sqlite3
-from database.registration import get_connection
+from app.database.registration import get_connection
 
 
 # Create Lead Table
