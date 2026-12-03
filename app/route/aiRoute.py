@@ -1,7 +1,7 @@
 
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
-from ai.chat import chatbot_response
+from app.ai.chat import chatbot_response
 
 chat = APIRouter(prefix="/chatbot", tags=["AI Chatbot"])
 
