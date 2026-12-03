@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Automation Assistant</title>
+
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+
+    <!-- Register Page -->
+    <div class="auth-container" id="register-page">
+
+        <h2>Admin Registration</h2>
+
+        <form id="register-form">
+
+            <input
+                type="text"
+                id="full_name"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="register-email"
+                placeholder="Email Address"
+                required
+            >
+
+            <input
+                type="password"
+                id="register-password"
+                placeholder="Password"
+                required
+            >
+             <select id="register-role" required>
+        <option value="">Select Role</option>
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+    </select>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p>
+            Already have an account?
+            <a href="#" id="show-login">Login</a>
+        </p>
+
+    </div>
+
+
+    <!-- Login Page -->
+    <div class="auth-container" id="login-page" style="display: none;">
+
+        <h2>Admin Login</h2>
+
+        <form id="login-form">
+
+            <input
+                type="email"
+                id="login-email"
+                placeholder="Email Address"
+                required
+            >
+
+            <input
+                type="password"
+                id="login-password"
+                placeholder="Password"
+                required
+            >
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="#" id="show-register">Register</a>
+        </p>
+
+    </div>
+
+
+    <script src="../js/auth.js"></script>
+
+</body>
+</html>

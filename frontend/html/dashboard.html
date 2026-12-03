@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Business Automation Dashboard</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <!-- Logout -->
+    <div style="text-align: right; margin-bottom: 20px;">
+        <button type="button" onclick="window.location.href='index.html?login'">
+            Logout
+        </button>
+    </div>
+
+    <div id="dashboard-page">
+
+        <h1>Business Automation Dashboard</h1>
+
+        <div class="dashboard-container">
+
+            <!-- AI Chatbot -->
+            <div class="chatbot-section">
+
+                <h2>AI Chatbot</h2>
+
+                <div id="chat-messages">
+                    <p>Welcome! How can I help you?</p>
+                </div>
+
+                <input
+                    type="text"
+                    id="chat-input"
+                    placeholder="Ask your question..."
+                >
+
+                <button type="button" id="send-message">
+                    Send
+                </button>
+
+                <button type="button" id="clear-chat">
+                    Clear
+                </button>
+
+            </div>
+
+            <!-- Lead Capture Form -->
+            <div class="lead-form-section">
+
+                <h2>Lead Capture Form</h2>
+
+                <form id="lead-form">
+
+                    <input
+                        type="text"
+                        id="full_name"
+                        placeholder="Full Name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Email Address"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        id="phone"
+                        placeholder="Phone Number"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        id="company_name"
+                        placeholder="Company Name"
+                    >
+
+                    <textarea
+                        id="requirement"
+                        placeholder="Requirement"
+                        required
+                    ></textarea>
+
+                    <button type="submit">
+                        Submit Lead
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- Admin Only Section -->
+        <div id="admin-section" style="display: none;">
+
+            <div class="search-section">
+
+                <button type="button" id="get-all-leads">
+                    Get All Leads
+                </button>
+
+                <input
+                    type="number"
+                    id="search-lead-id"
+                    placeholder="Enter Lead ID"
+                >
+
+                <button type="button" id="search-lead">
+                    Search by ID
+                </button>
+
+                <button type="button" id="total-leads">
+                    Total Leads
+                </button>
+
+            </div>
+
+            <!-- All Leads Table -->
+            <div class="leads-section">
+
+                <h2>All Leads</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Full Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Company</th>
+                            <th>Requirement</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="leads-table-body"></tbody>
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>
